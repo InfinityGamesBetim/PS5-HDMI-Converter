@@ -5,7 +5,7 @@
 **Utilitário de bancada para trocar o tipo de HDMI gravado na NOR do PS5,
 com o checksum do bloco recalculado.**
 
-[![Baixar](https://img.shields.io/badge/Baixar-v1.2-4a78b0?style=for-the-badge&logo=windows&logoColor=white)](../../releases/latest)
+[![Baixar](https://img.shields.io/badge/Baixar-v1.3-4a78b0?style=for-the-badge&logo=windows&logoColor=white)](../../releases/latest)
 [![Idiomas](https://img.shields.io/badge/PT%20%C2%B7%20EN%20%C2%B7%20ES-trilingue-56beff?style=for-the-badge)](#-three-languages)
 [![Plataforma](https://img.shields.io/badge/Windows-sem%20instala%C3%A7%C3%A3o-0b0f17?style=for-the-badge&logo=windows&logoColor=56beff)](../../releases/latest)
 [![Interposer](https://img.shields.io/badge/Comprar-Interposer%20Realtek-2ea043?style=for-the-badge)](https://infinitygames.com.br/realtek/)
@@ -79,22 +79,27 @@ diagrama. O mesmo diagrama está dentro do programa, no botão
 
 ## Download
 
-1. Abra a aba **[Releases](../../releases/latest)** e baixe `Conversor_HDMI_PS5.exe`.
-2. Execute. Não precisa instalar.
+1. Abra a aba **[Releases](../../releases/latest)** e baixe `Conversor_HDMI_PS5_v1.3.zip`.
+2. Extraia o ZIP (botão direito, **Extrair tudo**).
+3. Abra `Conversor_HDMI_PS5.exe` dentro da pasta. Não precisa instalar, mas
+   a pasta `_internal` tem de ficar junto do exe.
+
+SHA256 do ZIP:
+`a325d6671c14a28331a7d04c5f88615286b6844117f4dc39c2820f5966c1cd0b`
 
 ## 🌐 Three languages
 
 **English:** bench tool that converts the HDMI type stored in the PS5 NOR
 between Realtek, Panasonic and Nuvoton, recalculating the block checksum so the
 console does not beep. Reads and writes the NOR through an RP2040 or a CH341A,
-and saves a backup of the original before converting. Download the exe from
-[Releases](../../releases/latest).
+and saves a backup of the original before converting. Download the ZIP from
+[Releases](../../releases/latest), extract it and run the exe inside the folder.
 
 **Español:** herramienta de banco que convierte el tipo de HDMI guardado en la
 NOR de la PS5 entre Realtek, Panasonic y Nuvoton, recalculando el checksum del
 bloque para que la consola no pite. Lee y graba la NOR mediante un RP2040 o un
-CH341A, y guarda una copia del original antes de convertir. Descarga el exe en
-[Releases](../../releases/latest).
+CH341A, y guarda una copia del original antes de convertir. Descarga el ZIP en
+[Releases](../../releases/latest), extráelo y abre el exe de la carpeta.
 
 ## Interposer Realtek
 
