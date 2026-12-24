@@ -31,6 +31,26 @@ está gravado, o console não dá vídeo. Este programa troca o tipo gravado e
 
 </div>
 
+## Conversão Realtek para Panasonic no PS5
+
+Fomos os **pioneiros**: este é o primeiro software do mundo de conversão de HDMI
+na NOR do PS5, **Realtek para Panasonic** e nos outros sentidos.
+
+1. Leia a NOR do PS5 ou abra o dump `.bin` de 2 MB.
+2. Escolha o tipo **Panasonic**, que precisa casar com o CI ou o interposer da placa.
+3. Converta e grave na NOR. O checksum é recalculado automaticamente.
+
+Conversões disponíveis no PS5: Realtek para Panasonic, Panasonic para Realtek,
+Realtek para Nuvoton, Nuvoton para Realtek, Panasonic para Nuvoton e Nuvoton
+para Panasonic.
+
+**PS5 Realtek to Panasonic HDMI converter software:** we were the pioneers, with
+the world's first software for HDMI conversion on the PS5 NOR.
+
+**Software de conversión HDMI de PS5, Realtek a Panasonic:** fuimos los
+pioneros, con el primer software del mundo para la conversión de HDMI en la NOR
+de la PS5.
+
 ## Recursos
 
 | | |
