@@ -14,6 +14,10 @@ com o checksum do bloco recalculado.**
 
 ![](docs/divisor.png)
 
+> 🏆 **O primeiro software do mundo para conversão de HDMI na NOR do PS5.**
+> Desenvolvido por **Felipe Calmon** (InfinityGames), que concluiu o estudo
+> iniciado pela **TXD Games** e por **Thiago Max** e criou o programa.
+
 ## Visão geral
 
 O PS5 guarda na NOR o tipo de chip HDMI da placa: **Realtek**, **Panasonic** ou
@@ -89,13 +93,17 @@ SHA256 do ZIP:
 
 ## 🌐 Three languages
 
-**English:** bench tool that converts the HDMI type stored in the PS5 NOR
+**English:** the world's first software for HDMI conversion on the PS5 NOR.
+Felipe Calmon completed the study started by TXD Games and Thiago Max and
+developed the program. It is a bench tool that converts the HDMI type stored in the PS5 NOR
 between Realtek, Panasonic and Nuvoton, recalculating the block checksum so the
 console does not beep. Reads and writes the NOR through an RP2040 or a CH341A,
 and saves a backup of the original before converting. Download the ZIP from
 [Releases](../../releases/latest), extract it and run the exe inside the folder.
 
-**Español:** herramienta de banco que convierte el tipo de HDMI guardado en la
+**Español:** el primer software del mundo para la conversión de HDMI en la NOR
+de la PS5. Felipe Calmon concluyó el estudio iniciado por TXD Games y Thiago
+Max y desarrolló el programa. Es una herramienta de banco que convierte el tipo de HDMI guardado en la
 NOR de la PS5 entre Realtek, Panasonic y Nuvoton, recalculando el checksum del
 bloque para que la consola no pite. Lee y graba la NOR mediante un RP2040 o un
 CH341A, y guarda una copia del original antes de convertir. Descarga el ZIP en
@@ -108,8 +116,8 @@ Converte o HDMI do PS5 para Nuvoton direto no hardware.
 
 ## Créditos
 
-- **Estudos do offset de HDMI do PS5:** **TXD Games** e **Thiago Max**.
-- **Software e finalização do offset:** **Felipe Calmon**, InfinityGames.
+- **Início dos estudos do offset de HDMI do PS5:** **TXD Games** e **Thiago Max**.
+- **Conclusão dos estudos e desenvolvimento do software, o primeiro do mundo:** **Felipe Calmon**, InfinityGames.
 
 ## Aviso
 
